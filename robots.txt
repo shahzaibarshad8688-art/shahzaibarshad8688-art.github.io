@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://shahzaibarshad8688-art.github.io/sitemap.xml
+Sitemap: https://shahzaibarshad8688-art.github.io/Shahzaib-Arshad-Khagga/sitemap.xml
